@@ -109,6 +109,10 @@ python seed_3muti_expertMYtrain_l2d_Single_c_prediction.py \
 
 The [CENet baseline supplement](experiments/cenet_baseline/README.md) reports three-seed segmentation results, the evaluation protocol, and recorded training settings for QUBIQ Brain Growth, QUBIQ Prostate Task 1, and the CURVAS kidney, liver, and pancreas tasks.
 
+## AMOS22 MedSAM Experiments
+
+The [AMOS22 MedSAM supplement](experiments/amos_medsam/README.md) documents historical one- and three-expert DeferredSeg runs with seed-level scores, evaluation details, and the archived training entry points.
+
 ## Citation
 
 If this work is useful in your research, please cite:

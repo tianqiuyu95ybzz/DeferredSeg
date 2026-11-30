@@ -1,0 +1,376 @@
+{
+  "dataset": "AMOS22 (local preprocessed splits)",
+  "metric_scale": "fraction",
+  "groups": [
+    {
+      "organ_id": "organ_01",
+      "expert_count": 3,
+      "per_seed": [
+        {
+          "seed": 2023,
+          "test_sample_count": 3985,
+          "test": {
+            "Dice": 0.9393587099226984,
+            "IoU": 0.894669752956895,
+            "historical_sensitivity": 0.7080083135754192
+          },
+          "test_summary_sources": 2
+        },
+        {
+          "seed": 2025,
+          "test_sample_count": 3985,
+          "test": {
+            "Dice": 0.9461095469210349,
+            "IoU": 0.904526788861943,
+            "historical_sensitivity": 0.7103404374304548
+          },
+          "test_summary_sources": 2
+        }
+      ],
+      "available_test_seed_count": 2,
+      "available_seed_summary": {
+        "Dice": {
+          "mean": 0.9427341284218667,
+          "sample_std": 0.004773562620208742
+        },
+        "IoU": {
+          "mean": 0.899598270909419,
+          "sample_std": 0.006969976930858754
+        },
+        "historical_sensitivity": {
+          "mean": 0.7091743755029369,
+          "sample_std": 0.001649060592462637
+        }
+      }
+    },
+    {
+      "organ_id": "organ_10",
+      "expert_count": 1,
+      "per_seed": [
+        {
+          "seed": 2023,
+          "test_sample_count": 3332,
+          "test": {
+            "Dice": 0.9058821956732725,
+            "IoU": 0.8404454002099554,
+            "historical_sensitivity": 0.7002240339753502
+          },
+          "test_summary_sources": 2
+        }
+      ],
+      "available_test_seed_count": 1,
+      "available_seed_summary": {
+        "Dice": {
+          "mean": 0.9058821956732725,
+          "sample_std": null
+        },
+        "IoU": {
+          "mean": 0.8404454002099554,
+          "sample_std": null
+        },
+        "historical_sensitivity": {
+          "mean": 0.7002240339753502,
+          "sample_std": null
+        }
+      }
+    },
+    {
+      "organ_id": "organ_13",
+      "expert_count": 1,
+      "per_seed": [
+        {
+          "seed": 2023,
+          "test_sample_count": 3871,
+          "test": {
+            "Dice": 0.8774762747054321,
+            "IoU": 0.7960233290197851,
+            "historical_sensitivity": 0.6912344932447029
+          },
+          "test_summary_sources": 2
+        }
+      ],
+      "available_test_seed_count": 1,
+      "available_seed_summary": {
+        "Dice": {
+          "mean": 0.8774762747054321,
+          "sample_std": null
+        },
+        "IoU": {
+          "mean": 0.7960233290197851,
+          "sample_std": null
+        },
+        "historical_sensitivity": {
+          "mean": 0.6912344932447029,
+          "sample_std": null
+        }
+      }
+    },
+    {
+      "organ_id": "organ_13",
+      "expert_count": 3,
+      "per_seed": [
+        {
+          "seed": 2023,
+          "test_sample_count": 3871,
+          "test": {
+            "Dice": 0.8572324933092036,
+            "IoU": 0.7613412968468405,
+            "historical_sensitivity": 0.6823276682002034
+          },
+          "test_summary_sources": 2
+        },
+        {
+          "seed": 2025,
+          "test_sample_count": 3871,
+          "test": {
+            "Dice": 0.8392653579060282,
+            "IoU": 0.7355914833209398,
+            "historical_sensitivity": 0.6755372303094337
+          },
+          "test_summary_sources": 2
+        },
+        {
+          "seed": 2027,
+          "test": null
+        }
+      ],
+      "available_test_seed_count": 2,
+      "available_seed_summary": {
+        "Dice": {
+          "mean": 0.8482489256076159,
+          "sample_std": 0.012704683282082222
+        },
+        "IoU": {
+          "mean": 0.7484663900838902,
+          "sample_std": 0.018207867758453445
+        },
+        "historical_sensitivity": {
+          "mean": 0.6789324492548185,
+          "sample_std": 0.004801564679789344
+        }
+      },
+      "archived_test_aggregate": {
+        "seed_count": 2,
+        "means": {
+          "Dice": 0.8453319073031343,
+          "IoU": 0.7437307346619192,
+          "historical_sensitivity": 0.6780415843105108
+        },
+        "numerically_matching_seed_subsets": []
+      }
+    },
+    {
+      "organ_id": "organ_14",
+      "expert_count": 1,
+      "per_seed": [
+        {
+          "seed": 2025,
+          "test_sample_count": 1591,
+          "test": {
+            "Dice": 0.9230338179235336,
+            "IoU": 0.8702758296523395,
+            "historical_sensitivity": 0.705512290918194
+          },
+          "test_summary_sources": 2
+        }
+      ],
+      "available_test_seed_count": 1,
+      "available_seed_summary": {
+        "Dice": {
+          "mean": 0.9230338179235336,
+          "sample_std": null
+        },
+        "IoU": {
+          "mean": 0.8702758296523395,
+          "sample_std": null
+        },
+        "historical_sensitivity": {
+          "mean": 0.705512290918194,
+          "sample_std": null
+        }
+      }
+    },
+    {
+      "organ_id": "organ_14",
+      "expert_count": 3,
+      "per_seed": [
+        {
+          "seed": 2023,
+          "test_sample_count": 1591,
+          "test": {
+            "Dice": 0.8726667472068279,
+            "IoU": 0.7934076460403239,
+            "historical_sensitivity": 0.6872654169617779
+          },
+          "test_summary_sources": 2
+        },
+        {
+          "seed": 2025,
+          "test_sample_count": 1591,
+          "test": {
+            "Dice": 0.8808607021352542,
+            "IoU": 0.8057066472440415,
+            "historical_sensitivity": 0.6905976532501165
+          },
+          "test_summary_sources": 2
+        },
+        {
+          "seed": 2027,
+          "test_sample_count": 1591,
+          "test": {
+            "Dice": 0.8426456518748121,
+            "IoU": 0.755367494298518,
+            "historical_sensitivity": 0.6778126329143525
+          },
+          "test_summary_sources": 1
+        }
+      ],
+      "available_test_seed_count": 3,
+      "available_seed_summary": {
+        "Dice": {
+          "mean": 0.8653910337389648,
+          "sample_std": 0.020119630251370518
+        },
+        "IoU": {
+          "mean": 0.7848272625276278,
+          "sample_std": 0.02624356713057338
+        },
+        "historical_sensitivity": {
+          "mean": 0.6852252343754156,
+          "sample_std": 0.006632190059531373
+        }
+      }
+    },
+    {
+      "organ_id": "organ_15",
+      "expert_count": 1,
+      "per_seed": [
+        {
+          "seed": 2023,
+          "test_sample_count": 1385,
+          "test": {
+            "Dice": 0.9375699624204034,
+            "IoU": 0.8874891796643554,
+            "historical_sensitivity": 0.7063918006060556
+          },
+          "test_summary_sources": 2
+        },
+        {
+          "seed": 2025,
+          "test_sample_count": 1385,
+          "test": {
+            "Dice": 0.9388236457129793,
+            "IoU": 0.8885403448809946,
+            "historical_sensitivity": 0.7065425972140799
+          },
+          "test_summary_sources": 2
+        },
+        {
+          "seed": 2027,
+          "test_sample_count": 1385,
+          "test": {
+            "Dice": 0.9385018224051282,
+            "IoU": 0.8893133095724488,
+            "historical_sensitivity": 0.7067342961842641
+          },
+          "test_summary_sources": 2
+        }
+      ],
+      "available_test_seed_count": 3,
+      "available_seed_summary": {
+        "Dice": {
+          "mean": 0.9382984768461703,
+          "sample_std": 0.0006511086789330479
+        },
+        "IoU": {
+          "mean": 0.8884476113725996,
+          "sample_std": 0.0009155938554209976
+        },
+        "historical_sensitivity": {
+          "mean": 0.7065562313347998,
+          "sample_std": 0.00017165436845287325
+        }
+      },
+      "archived_test_aggregate": {
+        "seed_count": 2,
+        "means": {
+          "Dice": 0.9386627340590538,
+          "IoU": 0.8889268272267217,
+          "historical_sensitivity": 0.706638446699172
+        },
+        "numerically_matching_seed_subsets": [
+          [
+            2025,
+            2027
+          ]
+        ]
+      }
+    },
+    {
+      "organ_id": "organ_15",
+      "expert_count": 3,
+      "per_seed": [
+        {
+          "seed": 2023,
+          "test_sample_count": 1385,
+          "test": {
+            "Dice": 0.8695282470276882,
+            "IoU": 0.7845975230122657,
+            "historical_sensitivity": 0.682475993526016
+          },
+          "test_summary_sources": 2
+        },
+        {
+          "seed": 2025,
+          "test_sample_count": 1385,
+          "test": {
+            "Dice": 0.8476915598265315,
+            "IoU": 0.7496575432960684,
+            "historical_sensitivity": 0.6746728025297157
+          },
+          "test_summary_sources": 2
+        },
+        {
+          "seed": 2027,
+          "test_sample_count": 1385,
+          "test": {
+            "Dice": 0.8002281429407453,
+            "IoU": 0.6823354983865367,
+            "historical_sensitivity": 0.6604012837570798
+          },
+          "test_summary_sources": 2
+        }
+      ],
+      "available_test_seed_count": 3,
+      "available_seed_summary": {
+        "Dice": {
+          "mean": 0.8391493165983217,
+          "sample_std": 0.035430968744062055
+        },
+        "IoU": {
+          "mean": 0.7388635215649569,
+          "sample_std": 0.05197849169596093
+        },
+        "historical_sensitivity": {
+          "mean": 0.6725166932709372,
+          "sample_std": 0.011194186357102233
+        }
+      },
+      "archived_test_aggregate": {
+        "seed_count": 3,
+        "means": {
+          "Dice": 0.8391493165983217,
+          "IoU": 0.7388635215649569,
+          "historical_sensitivity": 0.6725166932709371
+        },
+        "numerically_matching_seed_subsets": [
+          [
+            2023,
+            2025,
+            2027
+          ]
+        ]
+      }
+    }
+  ]
+}
