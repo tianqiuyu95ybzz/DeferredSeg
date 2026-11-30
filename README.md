@@ -111,7 +111,7 @@ The [CENet baseline supplement](experiments/cenet_baseline/README.md) reports th
 
 ## AMOS22 MedSAM Experiments
 
-The [AMOS22 MedSAM supplement](experiments/amos_medsam/README.md) documents historical one- and three-expert DeferredSeg runs with seed-level scores, evaluation details, and the archived training entry points.
+The [AMOS22 MedSAM archive](experiments/amos_medsam/historical_runners/) contains the historical training entry points and companion modules for the one- and three-expert DeferredSeg runs.
 
 ## Citation
 
