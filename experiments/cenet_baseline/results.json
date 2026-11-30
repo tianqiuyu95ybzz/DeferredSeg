@@ -1,0 +1,668 @@
+{
+  "method": "CENet automatic segmentation",
+  "training_seeds": [
+    2023,
+    2025,
+    2027
+  ],
+  "split_seed": 3407,
+  "internal_val_ratio": 0.2,
+  "metric_scale": "fraction",
+  "tasks": [
+    {
+      "task": "QUBIQ Brain Growth",
+      "split_counts": {
+        "train": {
+          "cases": 27,
+          "samples": 27
+        },
+        "internal_val": {
+          "cases": 7,
+          "samples": 7
+        },
+        "test": {
+          "cases": 5,
+          "samples": 5
+        }
+      },
+      "training_config": {
+        "model_name": "cenet",
+        "model_version": "cenet",
+        "n_gpu": 1,
+        "num_classes": 2,
+        "input_channels": 3,
+        "img_size": 224,
+        "batch_size": 8,
+        "num_workers": 0,
+        "max_epochs": 200,
+        "base_lr": 0.0005,
+        "optimizer": "AdamW",
+        "weight_decay": 0.0001,
+        "scheduler": "poly",
+        "eval_interval": 10,
+        "loss_type": "boundary",
+        "loss_weights": "1",
+        "encoder": "pvt_v2_b2",
+        "freeze_bb": false,
+        "no_ptenc": false,
+        "skip_mode": "cat",
+        "num_heads": "2,2,2",
+        "dec_up_block": "eucb",
+        "out_merge_mode": "cat",
+        "out_up_block": "upcn",
+        "out_up_ks": 3,
+        "scale_factors": "0.8,0.4",
+        "deterministic": 1,
+        "amp": true,
+        "compile": false
+      },
+      "training_config_verified_seeds": [
+        2023,
+        2025,
+        2027
+      ],
+      "per_seed": [
+        {
+          "seed": 2023,
+          "test_macro": {
+            "Dice": 0.9070215274537956,
+            "IoU": 0.8301502281146143,
+            "Sensitivity": 0.9195849635315433
+          },
+          "test_global": {
+            "Dice": 0.9056595540428503,
+            "IoU": 0.8275848319310978,
+            "Sensitivity": 0.9121874038588318
+          },
+          "best_internal_val_macro_dice": 0.9163554290009965
+        },
+        {
+          "seed": 2025,
+          "test_macro": {
+            "Dice": 0.908061766668243,
+            "IoU": 0.8317074270537113,
+            "Sensitivity": 0.9229564715246281
+          },
+          "test_global": {
+            "Dice": 0.9076588337684943,
+            "IoU": 0.8309298063899291,
+            "Sensitivity": 0.9167142794356788
+          },
+          "best_internal_val_macro_dice": 0.9175815519334283
+        },
+        {
+          "seed": 2027,
+          "test_macro": {
+            "Dice": 0.9077943801793127,
+            "IoU": 0.8312659547133695,
+            "Sensitivity": 0.9185450327429256
+          },
+          "test_global": {
+            "Dice": 0.9072927378946678,
+            "IoU": 0.8303163796555867,
+            "Sensitivity": 0.911220498395816
+          },
+          "best_internal_val_macro_dice": 0.9162447736398854
+        }
+      ],
+      "test_macro": {
+        "Dice": {
+          "n": 3,
+          "mean": 0.9076258914337837,
+          "std": 0.0005401997305126774
+        },
+        "IoU": {
+          "n": 3,
+          "mean": 0.8310412032938984,
+          "std": 0.0008025596765331143
+        },
+        "Sensitivity": {
+          "n": 3,
+          "mean": 0.9203621559330323,
+          "std": 0.002306126417366663
+        }
+      },
+      "test_global": {
+        "Dice": {
+          "n": 3,
+          "mean": 0.9068703752353375,
+          "std": 0.001064458790813576
+        },
+        "IoU": {
+          "n": 3,
+          "mean": 0.829610339325538,
+          "std": 0.0017807535605187078
+        },
+        "Sensitivity": {
+          "n": 3,
+          "mean": 0.9133740605634423,
+          "std": 0.00293283533963924
+        }
+      }
+    },
+    {
+      "task": "QUBIQ Prostate Task 1",
+      "split_counts": {
+        "train": {
+          "cases": 38,
+          "samples": 38
+        },
+        "internal_val": {
+          "cases": 9,
+          "samples": 9
+        },
+        "test": {
+          "cases": 7,
+          "samples": 7
+        }
+      },
+      "training_config": {
+        "model_name": "cenet",
+        "model_version": "cenet",
+        "n_gpu": 1,
+        "num_classes": 2,
+        "input_channels": 3,
+        "img_size": 224,
+        "batch_size": 8,
+        "num_workers": 0,
+        "max_epochs": 200,
+        "base_lr": 0.0005,
+        "optimizer": "AdamW",
+        "weight_decay": 0.0001,
+        "scheduler": "poly",
+        "eval_interval": 10,
+        "loss_type": "boundary",
+        "loss_weights": "1",
+        "encoder": "pvt_v2_b2",
+        "freeze_bb": false,
+        "no_ptenc": false,
+        "skip_mode": "cat",
+        "num_heads": "2,2,2",
+        "dec_up_block": "eucb",
+        "out_merge_mode": "cat",
+        "out_up_block": "upcn",
+        "out_up_ks": 3,
+        "scale_factors": "0.8,0.4",
+        "deterministic": 1,
+        "amp": true,
+        "compile": false
+      },
+      "training_config_verified_seeds": [
+        2023,
+        2025,
+        2027
+      ],
+      "per_seed": [
+        {
+          "seed": 2023,
+          "test_macro": {
+            "Dice": 0.9459996614885972,
+            "IoU": 0.8996813820816602,
+            "Sensitivity": 0.9635594678828296
+          },
+          "test_global": {
+            "Dice": 0.9587146304724575,
+            "IoU": 0.9207030642401618,
+            "Sensitivity": 0.9635369188696444
+          },
+          "best_internal_val_macro_dice": 0.9600429278223062
+        },
+        {
+          "seed": 2025,
+          "test_macro": {
+            "Dice": 0.938045462168024,
+            "IoU": 0.8866265023585708,
+            "Sensitivity": 0.965769401465599
+          },
+          "test_global": {
+            "Dice": 0.9530983969931575,
+            "IoU": 0.9103992144588665,
+            "Sensitivity": 0.9659135304076052
+          },
+          "best_internal_val_macro_dice": 0.9608538671443232
+        },
+        {
+          "seed": 2027,
+          "test_macro": {
+            "Dice": 0.9427109715461733,
+            "IoU": 0.8944287731035507,
+            "Sensitivity": 0.9723304234599579
+          },
+          "test_global": {
+            "Dice": 0.955668662995135,
+            "IoU": 0.9151010116540081,
+            "Sensitivity": 0.9688761557494465
+          },
+          "best_internal_val_macro_dice": 0.9572591628532927
+        }
+      ],
+      "test_macro": {
+        "Dice": {
+          "n": 3,
+          "mean": 0.9422520317342649,
+          "std": 0.003996910184263296
+        },
+        "IoU": {
+          "n": 3,
+          "mean": 0.8935788858479272,
+          "std": 0.0065688052495515535
+        },
+        "Sensitivity": {
+          "n": 3,
+          "mean": 0.9672197642694623,
+          "std": 0.004561806619214779
+        }
+      },
+      "test_global": {
+        "Dice": {
+          "n": 3,
+          "mean": 0.9558272301535834,
+          "std": 0.0028114724400759342
+        },
+        "IoU": {
+          "n": 3,
+          "mean": 0.9154010967843454,
+          "std": 0.005158475394238291
+        },
+        "Sensitivity": {
+          "n": 3,
+          "mean": 0.9661088683422321,
+          "std": 0.002674972952421744
+        }
+      }
+    },
+    {
+      "task": "CURVAS Kidney",
+      "split_counts": {
+        "train": {
+          "cases": 13,
+          "samples": 2133
+        },
+        "internal_val": {
+          "cases": 3,
+          "samples": 408
+        },
+        "test": {
+          "cases": 4,
+          "samples": 658
+        }
+      },
+      "training_config": {
+        "model_name": "cenet",
+        "model_version": "cenet",
+        "n_gpu": 1,
+        "num_classes": 2,
+        "input_channels": 3,
+        "img_size": 224,
+        "batch_size": 8,
+        "num_workers": 0,
+        "max_epochs": 200,
+        "base_lr": 0.0001,
+        "optimizer": "AdamW",
+        "weight_decay": 0.0001,
+        "scheduler": "poly",
+        "eval_interval": 10,
+        "loss_type": "boundary",
+        "loss_weights": "1",
+        "encoder": "pvt_v2_b2",
+        "freeze_bb": false,
+        "no_ptenc": false,
+        "skip_mode": "cat",
+        "num_heads": "2,2,2",
+        "dec_up_block": "eucb",
+        "out_merge_mode": "cat",
+        "out_up_block": "upcn",
+        "out_up_ks": 3,
+        "scale_factors": "0.8,0.4",
+        "deterministic": 1,
+        "amp": false,
+        "compile": false
+      },
+      "training_config_verified_seeds": [
+        2023,
+        2025,
+        2027
+      ],
+      "per_seed": [
+        {
+          "seed": 2023,
+          "test_macro": {
+            "Dice": 0.9325982944556197,
+            "IoU": 0.8875501848950038,
+            "Sensitivity": 0.9399079256558097
+          },
+          "test_global": {
+            "Dice": 0.9553070012447928,
+            "IoU": 0.9144380237860105,
+            "Sensitivity": 0.9658717688665612
+          },
+          "best_internal_val_macro_dice": 0.9242163812309853
+        },
+        {
+          "seed": 2025,
+          "test_macro": {
+            "Dice": 0.9354985770527349,
+            "IoU": 0.8938564149500905,
+            "Sensitivity": 0.9467318553909091
+          },
+          "test_global": {
+            "Dice": 0.9567991509958973,
+            "IoU": 0.9171763538242045,
+            "Sensitivity": 0.9712318113265054
+          },
+          "best_internal_val_macro_dice": 0.9296225394927966
+        },
+        {
+          "seed": 2027,
+          "test_macro": {
+            "Dice": 0.9269905975659285,
+            "IoU": 0.881845003180111,
+            "Sensitivity": 0.9468081716667611
+          },
+          "test_global": {
+            "Dice": 0.9533813928706694,
+            "IoU": 0.9109157685296723,
+            "Sensitivity": 0.9755592573713722
+          },
+          "best_internal_val_macro_dice": 0.9211677754069193
+        }
+      ],
+      "test_macro": {
+        "Dice": {
+          "n": 3,
+          "mean": 0.9316958230247611,
+          "std": 0.0043251901402847695
+        },
+        "IoU": {
+          "n": 3,
+          "mean": 0.8877505343417352,
+          "std": 0.006008211722518133
+        },
+        "Sensitivity": {
+          "n": 3,
+          "mean": 0.9444826509044933,
+          "std": 0.003962012035468514
+        }
+      },
+      "test_global": {
+        "Dice": {
+          "n": 3,
+          "mean": 0.9551625150371198,
+          "std": 0.0017134540696488432
+        },
+        "IoU": {
+          "n": 3,
+          "mean": 0.9141767153799624,
+          "std": 0.0031384619831745287
+        },
+        "Sensitivity": {
+          "n": 3,
+          "mean": 0.9708876125214796,
+          "std": 0.004852907684651224
+        }
+      }
+    },
+    {
+      "task": "CURVAS Liver",
+      "split_counts": {
+        "train": {
+          "cases": 13,
+          "samples": 3129
+        },
+        "internal_val": {
+          "cases": 3,
+          "samples": 678
+        },
+        "test": {
+          "cases": 4,
+          "samples": 1072
+        }
+      },
+      "training_config": {
+        "model_name": "cenet",
+        "model_version": "cenet",
+        "n_gpu": 1,
+        "num_classes": 2,
+        "input_channels": 3,
+        "img_size": 224,
+        "batch_size": 8,
+        "num_workers": 0,
+        "max_epochs": 200,
+        "base_lr": 0.0001,
+        "optimizer": "AdamW",
+        "weight_decay": 0.0001,
+        "scheduler": "poly",
+        "eval_interval": 10,
+        "loss_type": "boundary",
+        "loss_weights": "1",
+        "encoder": "pvt_v2_b2",
+        "freeze_bb": false,
+        "no_ptenc": false,
+        "skip_mode": "cat",
+        "num_heads": "2,2,2",
+        "dec_up_block": "eucb",
+        "out_merge_mode": "cat",
+        "out_up_block": "upcn",
+        "out_up_ks": 3,
+        "scale_factors": "0.8,0.4",
+        "deterministic": 1,
+        "amp": false,
+        "compile": false
+      },
+      "training_config_verified_seeds": [
+        2023,
+        2025,
+        2027
+      ],
+      "per_seed": [
+        {
+          "seed": 2023,
+          "test_macro": {
+            "Dice": 0.9490727660688786,
+            "IoU": 0.9162181118846189,
+            "Sensitivity": 0.9549455202527513
+          },
+          "test_global": {
+            "Dice": 0.9728542947950439,
+            "IoU": 0.9471434187625029,
+            "Sensitivity": 0.9774856389294827
+          },
+          "best_internal_val_macro_dice": 0.9389975036038352
+        },
+        {
+          "seed": 2025,
+          "test_macro": {
+            "Dice": 0.949494788268235,
+            "IoU": 0.9158349198979631,
+            "Sensitivity": 0.9559106904198926
+          },
+          "test_global": {
+            "Dice": 0.972525311754267,
+            "IoU": 0.9465199706425039,
+            "Sensitivity": 0.9776594548791743
+          },
+          "best_internal_val_macro_dice": 0.9399894951140637
+        },
+        {
+          "seed": 2027,
+          "test_macro": {
+            "Dice": 0.9465976122621299,
+            "IoU": 0.9111101275439107,
+            "Sensitivity": 0.9585285052455903
+          },
+          "test_global": {
+            "Dice": 0.9709356542271164,
+            "IoU": 0.9435130642854899,
+            "Sensitivity": 0.9788879746757718
+          },
+          "best_internal_val_macro_dice": 0.9409089725488496
+        }
+      ],
+      "test_macro": {
+        "Dice": {
+          "n": 3,
+          "mean": 0.9483883888664145,
+          "std": 0.0015651473793311468
+        },
+        "IoU": {
+          "n": 3,
+          "mean": 0.9143877197754976,
+          "std": 0.0028449371086331607
+        },
+        "Sensitivity": {
+          "n": 3,
+          "mean": 0.9564615719727447,
+          "std": 0.0018539277841064922
+        }
+      },
+      "test_global": {
+        "Dice": {
+          "n": 3,
+          "mean": 0.9721050869254757,
+          "std": 0.0010260297691947527
+        },
+        "IoU": {
+          "n": 3,
+          "mean": 0.9457254845634989,
+          "std": 0.001941204395341116
+        },
+        "Sensitivity": {
+          "n": 3,
+          "mean": 0.9780110228281429,
+          "std": 0.000764418997269552
+        }
+      }
+    },
+    {
+      "task": "CURVAS Pancreas",
+      "split_counts": {
+        "train": {
+          "cases": 13,
+          "samples": 1570
+        },
+        "internal_val": {
+          "cases": 3,
+          "samples": 322
+        },
+        "test": {
+          "cases": 4,
+          "samples": 537
+        }
+      },
+      "training_config": {
+        "model_name": "cenet",
+        "model_version": "cenet",
+        "n_gpu": 1,
+        "num_classes": 2,
+        "input_channels": 3,
+        "img_size": 224,
+        "batch_size": 8,
+        "num_workers": 0,
+        "max_epochs": 200,
+        "base_lr": 0.0001,
+        "optimizer": "AdamW",
+        "weight_decay": 0.0001,
+        "scheduler": "poly",
+        "eval_interval": 10,
+        "loss_type": "boundary",
+        "loss_weights": "1",
+        "encoder": "pvt_v2_b2",
+        "freeze_bb": false,
+        "no_ptenc": false,
+        "skip_mode": "cat",
+        "num_heads": "2,2,2",
+        "dec_up_block": "eucb",
+        "out_merge_mode": "cat",
+        "out_up_block": "upcn",
+        "out_up_ks": 3,
+        "scale_factors": "0.8,0.4",
+        "deterministic": 1,
+        "amp": false,
+        "compile": false
+      },
+      "training_config_verified_seeds": [
+        2023,
+        2025,
+        2027
+      ],
+      "per_seed": [
+        {
+          "seed": 2023,
+          "test_macro": {
+            "Dice": 0.451066018974219,
+            "IoU": 0.3481407455279029,
+            "Sensitivity": 0.3822467946920576
+          },
+          "test_global": {
+            "Dice": 0.6201805774018156,
+            "IoU": 0.44946502944133276,
+            "Sensitivity": 0.48773218268771856
+          },
+          "best_internal_val_macro_dice": 0.43648497770696437
+        },
+        {
+          "seed": 2025,
+          "test_macro": {
+            "Dice": 0.49890836928416266,
+            "IoU": 0.3904510409106973,
+            "Sensitivity": 0.43563616945658684
+          },
+          "test_global": {
+            "Dice": 0.6656973452909454,
+            "IoU": 0.4989103056503332,
+            "Sensitivity": 0.5440599218833705
+          },
+          "best_internal_val_macro_dice": 0.4697991196741701
+        },
+        {
+          "seed": 2027,
+          "test_macro": {
+            "Dice": 0.49013996724596876,
+            "IoU": 0.3783203297636035,
+            "Sensitivity": 0.4282298717425145
+          },
+          "test_global": {
+            "Dice": 0.6419011912106687,
+            "IoU": 0.47264689951601346,
+            "Sensitivity": 0.5269658215395404
+          },
+          "best_internal_val_macro_dice": 0.4208118707888149
+        }
+      ],
+      "test_macro": {
+        "Dice": {
+          "n": 3,
+          "mean": 0.4800381185014501,
+          "std": 0.025470730885423978
+        },
+        "IoU": {
+          "n": 3,
+          "mean": 0.3723040387340679,
+          "std": 0.021787314936881994
+        },
+        "Sensitivity": {
+          "n": 3,
+          "mean": 0.41537094529705304,
+          "std": 0.028924389819565435
+        }
+      },
+      "test_global": {
+        "Dice": {
+          "n": 3,
+          "mean": 0.6425930379678099,
+          "std": 0.02276626953894188
+        },
+        "IoU": {
+          "n": 3,
+          "mean": 0.47367407820255975,
+          "std": 0.024738636924589375
+        },
+        "Sensitivity": {
+          "n": 3,
+          "mean": 0.5195859753702098,
+          "std": 0.02887992638210117
+        }
+      }
+    }
+  ]
+}

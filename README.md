@@ -105,6 +105,10 @@ python seed_3muti_expertMYtrain_l2d_Single_c_prediction.py \
   -task_name deferredseg_experiment
 ```
 
+## CENet Comparison Baseline
+
+The [CENet baseline supplement](experiments/cenet_baseline/README.md) reports three-seed segmentation results, the evaluation protocol, and recorded training settings for QUBIQ Brain Growth, QUBIQ Prostate Task 1, and the CURVAS kidney, liver, and pancreas tasks.
+
 ## Citation
 
 If this work is useful in your research, please cite:
